@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1140" height="260" viewBox="0 0 1140 260" role="img" aria-labelledby="title desc">
+  <title id="title">16:9 input on a 3440 by 1440 display</title>
+  <desc id="desc">A circular target becomes wide in full-screen mode and narrow in stock 5:4. Patched 5:4 centers the round target with 440 dark columns at each side.</desc>
+  <defs>
+    <!-- One unit represents ten panel pixels. Scale only the horizontal axis. -->
+    <g id="signal">
+      <rect x="-128" y="-72" width="256" height="144" fill="currentColor" opacity=".19"/>
+      <g stroke="currentColor" fill="none">
+        <path opacity=".19" d="M-96 -72v144M-64 -72v144M-32 -72v144M32 -72v144M64 -72v144M96 -72v144M-128 -48h256M-128 -24h256M-128 24h256M-128 48h256"/>
+        <path opacity=".65" d="M-128 0h256M0 -72v144"/>
+        <circle r="47" stroke-width="3"/>
+        <circle r="34" stroke-width="1.5"/>
+        <circle r="8" fill="currentColor" stroke="none"/>
+        <path stroke-width="3" d="M-118 -48v-14h14M118 -48v-14h-14M-118 48v14h14M118 48v14h-14"/>
+      </g>
+    </g>
+    <rect id="panel" x="-172" y="-72" width="344" height="144" fill="#030609" stroke="#52647A" stroke-width="2" rx="4"/>
+  </defs>
+  <rect width="1140" height="260" rx="14" fill="#101923"/>
+  <g font-family="system-ui, sans-serif" text-anchor="middle" font-size="20" font-weight="600" fill="#F4F8FE">
+    <g transform="translate(198 128)">
+      <text y="-90">Wide 21:9</text>
+      <use xlink:href="#panel"/>
+      <use xlink:href="#signal" color="#94BAEC" transform="scale(1.34375 1)"/>
+      <text y="106" font-weight="400" font-size="18" fill="#C1D1E2">3440 × 1440 · stretched</text>
+    </g>
+    <g transform="translate(570 128)">
+      <text y="-90">Stock 5:4</text>
+      <use xlink:href="#panel"/>
+      <use xlink:href="#signal" color="#FFC280" transform="scale(.703125 1)"/>
+      <text y="106" font-weight="400" font-size="18" fill="#C1D1E2">1800 × 1440 · squeezed</text>
+    </g>
+    <g transform="translate(942 128)">
+      <text y="-90" fill="#66E8C4">Patched 5:4 on HDMI</text>
+      <use xlink:href="#panel"/>
+      <use xlink:href="#signal" color="#66E8C4"/>
+      <text y="106" font-weight="400" font-size="18" fill="#66E8C4">2560 × 1440 · 16:9</text>
+    </g>
+  </g>
+</svg>

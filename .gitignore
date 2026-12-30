@@ -1,0 +1,15 @@
+# Keep local firmware, installers, logs and photos out of the source tree.
+*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/p3421w/
+!/p3421w/*.py
+!/tests/
+!/tests/*.py
+!/docs/
+!/docs/*.md
+!/docs/*.svg
+!/.github/
+!/.github/ISSUE_TEMPLATE/
+!/.github/ISSUE_TEMPLATE/*.md
